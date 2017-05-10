@@ -59,6 +59,16 @@ Add the following to be able to use the admin tools:
     AUTHZ_GROUP_BACKEND = 'authz_group.authz_implementation.settings.Settings'
     AUTHZ_GROUP_MEMBERS = { "sqlshare_support": [ "< Your Login Name >", ] }
 
+Compressor requires a path it can write files to.  For a development server, you can do:
+
+    STATIC_ROOT = 'static/'
+
+For production, there are a number of considerations in the [compressor documentation](http://django-compressor.readthedocs.io/en/latest/scenarios/).
+
+The 3rd party library that supports Google logins requires settings, even if you aren't using Google logins.  You can add this to your settings.py file to get around it:
+
+    GOOGLE_OAUTH2_CLIENT_ID = ''
+    GOOGLE_OAUTH2_CLIENT_SECRET = ''
 
 If you are at the point where you want to connect to a database instead of using SQLite, edit the [DATABASES](https://docs.djangoproject.com/en/1.11/ref/settings/#databases) section.
 
