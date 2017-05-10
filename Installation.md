@@ -94,3 +94,5 @@ Create the databases:
 You should now be able to run your development server:
 
     $ python manage.py runserver 0.0.0.0:<your port>
+
+If you go to http://<your development host>:<your port>/o/applications/ you should be able to create an OAuth application.  You should be able to install the [SQLShare Command Line Tools](https://github.com/uw-it-aca/sqlshare-client/wiki/Command-Line-Tools) to test your installation.
